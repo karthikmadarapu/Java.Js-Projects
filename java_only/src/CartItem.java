@@ -2,12 +2,13 @@ public class CartItem {
     private Product product;
     private int quantity;
 
-    public CartItem(Product product, int quantity) {
+    public CartItem(Product product, int quantity) { // constructor
         this.product = product;
         this.quantity = quantity;
     }
 
 
+    // Setting up Getters and Setters
     public Product getProduct(){return product;}
     public int getQuantity(){return quantity;}
     public void setQuantity(int quantity){this.quantity = quantity;}

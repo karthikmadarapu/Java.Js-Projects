@@ -15,7 +15,7 @@ public class Product {
    }
 
 
-   // Getters
+   // Getters / Product
     public int getId(){return id;}
     public String getName(){return name;}
     public String getCategory(){return category;}
